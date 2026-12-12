@@ -1,0 +1,98 @@
+{
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    99
+  ],
+  "campaigns": 5,
+  "mean_candidates": 275,
+  "mean_true_specific": 43,
+  "roc_auc_mean": 0.83,
+  "roc_auc_sd": 0.031,
+  "average_precision_mean": 0.686,
+  "precision_at_50_mean": 0.588,
+  "recall_at_50_mean": 0.677,
+  "baseline_auc_enrichment_only": 0.772,
+  "baseline_auc_specificity_only": 0.758,
+  "single_run_auc": {
+    "rule-based score": 0.833,
+    "on-target enrichment only": 0.784,
+    "specificity index only": 0.77
+  },
+  "top_clone": {
+    "clone_id": "NB02342",
+    "score": 94.0,
+    "enrichment_pre": 5.62,
+    "specificity_index": 13.18,
+    "cluster_size": 3
+  },
+  "per_seed": [
+    {
+      "n_candidates": 274,
+      "n_true_specific": 43,
+      "roc_auc": 0.833,
+      "average_precision": 0.711,
+      "precision_at_50": 0.62,
+      "recall_at_50": 0.721,
+      "median_score_true": 75.0,
+      "median_score_false": 2.0,
+      "seed": 7,
+      "auc_enrichment_only": 0.784,
+      "auc_specificity_only": 0.77
+    },
+    {
+      "n_candidates": 287,
+      "n_true_specific": 42,
+      "roc_auc": 0.776,
+      "average_precision": 0.631,
+      "precision_at_50": 0.48,
+      "recall_at_50": 0.571,
+      "median_score_true": 72.0,
+      "median_score_false": 3.0,
+      "seed": 11,
+      "auc_enrichment_only": 0.757,
+      "auc_specificity_only": 0.686
+    },
+    {
+      "n_candidates": 284,
+      "n_true_specific": 43,
+      "roc_auc": 0.829,
+      "average_precision": 0.635,
+      "precision_at_50": 0.6,
+      "recall_at_50": 0.698,
+      "median_score_true": 76.0,
+      "median_score_false": 3.0,
+      "seed": 23,
+      "auc_enrichment_only": 0.768,
+      "auc_specificity_only": 0.769
+    },
+    {
+      "n_candidates": 265,
+      "n_true_specific": 43,
+      "roc_auc": 0.87,
+      "average_precision": 0.76,
+      "precision_at_50": 0.64,
+      "recall_at_50": 0.744,
+      "median_score_true": 79.0,
+      "median_score_false": 2.0,
+      "seed": 42,
+      "auc_enrichment_only": 0.785,
+      "auc_specificity_only": 0.816
+    },
+    {
+      "n_candidates": 268,
+      "n_true_specific": 46,
+      "roc_auc": 0.842,
+      "average_precision": 0.692,
+      "precision_at_50": 0.6,
+      "recall_at_50": 0.652,
+      "median_score_true": 73.0,
+      "median_score_false": 3.0,
+      "seed": 99,
+      "auc_enrichment_only": 0.766,
+      "auc_specificity_only": 0.749
+    }
+  ]
+}
